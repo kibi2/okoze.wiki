@@ -341,12 +341,12 @@ One reason I record the feature and tests in the commit history is that the deve
 The final history for this episode looks approximately like this:
 
 ```bash
-git log --oneline -10 --reverse
-
-480865f 🟧 1A Development environment
-d4f6423 🟢 The project can be edited in VSCode
-b9a2848 🟢 The Web Server can be started and the Canvas and a shape can be displayed in the browser
-ce6537b (HEAD -> main) 🟢 The project contents can be viewed in the GitHub repository
+$ git log --oneline --reverse
+ffce7aa 🟧 1A Development environment
+75425a3 🟢 The project can be edited in VSCode
+e6b2ad9 🟢 The Web Server can be started and the Canvas and a shape can be displayed in the browser
+a8e76d1 🟢 The project contents can be viewed in the GitHub repository
+ee693a0 (HEAD -> main, origin/main) doc: Add README and MIT license
 ```
 
 The actual commit IDs will of course be different.
