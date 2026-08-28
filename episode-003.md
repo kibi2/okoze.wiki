@@ -341,7 +341,10 @@ One reason I record the feature and tests in the commit history is that the deve
 The final history for this episode looks approximately like this:
 
 ```bash
-$ git log --oneline --reverse
+git log --oneline --reverse
+```
+
+```console
 ffce7aa 🟧 1A Development environment
 75425a3 🟢 The project can be edited in VSCode
 e6b2ad9 🟢 The Web Server can be started and the Canvas and a shape can be displayed in the browser
