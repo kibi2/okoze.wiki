@@ -323,7 +323,7 @@ Before finishing, I add two files that are useful for an open-source project:
 
 ```text
 README.md
-LICENSE.md
+LICENSE
 ```
 
 The project uses the MIT License.
