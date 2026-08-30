@@ -127,8 +127,6 @@ The basic procedure is:
 
 This sounds almost too simple.
 
-And, of course, there is a limit to how far this can be taken. If I first have to write a specification for writing the specification, and another specification for that specification, I will never get around to writing any code.
-
 The point is simply to put the next piece of work into words before implementing it.
 
 > [!TIP]
