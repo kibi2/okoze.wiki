@@ -48,7 +48,7 @@ The development environment is the one I described in the previous episode.
 | Graphics             | Canvas API         |
 | Version control      | Git / GitHub       |
 
-The exact versions are not particularly important for this project.
+The exact versions are not particularly important at this stage.
 
 For reference, my current environment is:
 
