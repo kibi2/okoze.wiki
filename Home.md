@@ -11,16 +11,16 @@ changes made along the way.
 
 The main development series.
 
-- [Episode 001 - Motivation and Plan](episode-001)
-- [Episode 002 - Development Environment](episode-002)
-- [Episode 003 - Setting Up the Development Environment](episode-003)
+- [Motivation and Plan](episode-001)
+- [Development Environment](episode-002)
+- [Setting Up the Development Environment](episode-003)
 
 ## Wiki Tools
 
 Tools and experiments for maintaining this development series and
 its GitHub Wiki.
 
-- [Wiki Tools 001 - Publishing an Episode as a Web App with GitHub Pages](wiki-tools-001)
+- [Publishing an Episode as a Web App with GitHub Pages](wiki-tools-001)
 
 ## Columns
 
