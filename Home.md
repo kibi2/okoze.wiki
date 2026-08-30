@@ -14,6 +14,7 @@ The main development series.
 - [Motivation and Plan](episode-001)
 - [Development Environment](episode-002)
 - [Setting Up the Development Environment](episode-003)
+- [Paste an Image into Canvas](episode-004)
 
 ## Wiki Tools
 
