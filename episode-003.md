@@ -251,8 +251,6 @@ The feature
 
 is now complete.
 
-I push the changes and create a pull request to merge the feature into `main`.
-
 This is a very small feature, but it demonstrates the development process I described in the first episode:
 
 ```text
