@@ -2,14 +2,18 @@
 
 This wiki is the development log for the okoze project.
 
-The main series records the development of okoze itself.
-The articles are written as the project develops, including
-requirements, design decisions, implementation, testing, and
-changes made along the way.
+okoze is a puzzle application for solving pencil puzzles digitally.
+It aims to turn puzzles printed on paper into digital data that can be
+edited, displayed, and solved on a computer.
 
-## Episodes
+The project is being developed in public.
+This wiki records the development process as it happens, including
+requirements, design decisions, implementation, testing, and changes
+made along the way.
 
-The main development series.
+## Development Series
+
+The main development series follows the development of okoze itself.
 
 - [Motivation and Plan](episode-001)
 - [Development Environment](episode-002)
@@ -19,7 +23,7 @@ The main development series.
 ## Wiki Tools
 
 Tools and experiments for maintaining this development series and
-its GitHub Wiki.
+publishing its development history.
 
 - [Publishing an Episode as a Web App with GitHub Pages](wiki-tools-001)
 
