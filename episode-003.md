@@ -38,15 +38,15 @@ I am not trying to build a complete development environment. I only need enough 
 
 The development environment is the one I described in the previous episode.
 
-| Purpose              | Tool               |
+| Purpose | Tool |
 | -------------------- | ------------------ |
-| Development machine  | Mac mini M4        |
-| IDE                  | Visual Studio Code |
-| Browser              | Chromium           |
-| Development server   | Live Server        |
-| Programming language | JavaScript         |
-| Graphics             | Canvas API         |
-| Version control      | Git / GitHub       |
+| Development machine | Mac mini M4 |
+| IDE | Visual Studio Code |
+| Browser | Chromium |
+| Development server | Live Server |
+| Programming language | JavaScript |
+| Graphics | Canvas API |
+| Version control | Git / GitHub |
 
 The exact versions are not particularly important at this stage.
 
@@ -312,6 +312,9 @@ The live demo for this episode is therefore available at:
 > **Live demo:** [okoze episode-003](https://kibi2.github.io/okoze/episode-003/)
 
 If you are interested in how this works, see [Publishing an Episode as a Web App with GitHub Pages](wiki-tools-001).
+
+> [!NOTE]
+> index.html has been modified for the live demo, including adding a title and other descriptive information.
 
 ---
 
