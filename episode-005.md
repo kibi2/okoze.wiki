@@ -41,12 +41,14 @@ Now the Canvas on the HTML side and okoze itself are separated.
 I add a test and make sure it works.
 
 > 🟧 1B1 Canvas Position and Size
+>
 > 🟢 okoze runs only on canvases with `id="okoze"`
 
 There are also some unfinished tests for 1B1, but those are demo-page features rather than okoze itself, so I'll move them to the project's [`docs/todo.md`](https://github.com/kibi2/okoze/blob/main/docs/todo.md).
 
-> 🔴 Display the Canvas at the maximum available window size 
-> 🔴 Resize the Canvas when the window size changes 
+> 🔴 Display the Canvas at the maximum available window size (demo feature)
+>
+> 🔴 Resize the Canvas when the window size changes (demo feature)
 
 ## 🟧 1B3 Draw and Position a 9×9 Grid
 
