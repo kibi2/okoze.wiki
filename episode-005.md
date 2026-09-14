@@ -8,7 +8,7 @@ And if I am already working on a puzzle, okoze should probably ask for confirmat
 
 So I will add this to the feature list.
 
-🟧 **1B7 Create a New Game**
+🟧 **1Cx Create a New Game**
 
 I haven't decided exactly how this should work yet. I won't implement it for now. I just want it on the feature list so I don't forget about it.
 
@@ -40,12 +40,12 @@ Now the Canvas on the HTML side and okoze itself are separated.
 
 I add a test and make sure it works.
 
-There are also some unfinished tests for 1B1, but those are demo-page features rather than okoze itself, so I'll explicitly mark them as such.
-
 > 🟧 1B1 Canvas Position and Size
 >
 > 🟢 okoze runs only on canvases with `id="okoze"`
->
+
+There are also some unfinished tests for 1B1, but those are demo-page features rather than okoze itself, so I'll move them to the project's [`docs/todo.md`](https://github.com/kibi2/okoze/blob/main/docs/todo.md).
+
 > 🔴 Display the Canvas at the maximum available window size (demo feature)
 >
 > 🔴 Resize the Canvas when the window size changes (demo feature)
