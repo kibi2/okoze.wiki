@@ -19,6 +19,7 @@ The main development series follows the development of okoze itself.
 - [Development Environment](episode-002)
 - [Setting Up the Development Environment](episode-003)
 - [Paste an Image into Canvas](episode-004)
+- [Drawing a 9×9 Grid — Part 1](episode-005)
 
 ## Wiki Tools
 
@@ -26,6 +27,7 @@ Tools and experiments for maintaining this development series and
 publishing its development history.
 
 - [Publishing an Episode as a Web App with GitHub Pages](wiki-tools-001)
+- [Change a Published Live Demo](wiki-tools-002)
 
 ## Columns
 
