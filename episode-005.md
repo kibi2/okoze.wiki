@@ -295,7 +295,7 @@ Implementation complete.
 
 ## Links
 
-Code, live demo
+[Source code](https://github.com/kibi2/okoze/tree/episode-005), [Live demo](https://kibi2.github.io/okoze/episode-005/)
 
 ## Next Episode
 
